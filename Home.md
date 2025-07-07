@@ -1,5 +1,4 @@
-Welcome to the build123dWebAssmGenDemo wiki!
-from chatgpt:
+ideas from chatgpt
 
 As a Model Designer (writing scripts):
 
