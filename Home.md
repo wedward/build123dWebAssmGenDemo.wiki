@@ -1,4 +1,7 @@
-ideas from chatgpt
+wedward
+
+
+ideas from chatgpt:
 
 As a Model Designer (writing scripts):
 
